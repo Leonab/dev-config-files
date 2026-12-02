@@ -127,7 +127,7 @@ source ~/fzf-git.sh/fzf-git.sh
 # Git commands
 alias gl='git pull'
 alias gp='git push'
-alias gs='git status'
+alias gs='git status -s'
 alias gb='git branch'
 alias gco='git checkout'
 alias gcb='git checkout -b'
