@@ -179,3 +179,10 @@ alias cd='z'
 alias assume="source $(brew --prefix)/bin/assume"
 
 eval "$(~/.local/bin/mise activate zsh)"
+
+
+# Added by Antigravity CLI installer
+export PATH="~/.local/bin:$PATH"
+
+# Added by Devin
+export PATH="~/.codeium/windsurf/bin:$PATH"
