@@ -168,6 +168,14 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
+# OpenTUI does not auto-detect Rex's terminal notification protocol.
+function opencode() {
+  if [[ ${TERM_PROGRAM:-} == rex ]]; then
+    OPENTUI_NOTIFICATION_PROTOCOL=${OPENTUI_NOTIFICATION_PROTOCOL:-osc777} command opencode "$@"
+  else
+    command opencode "$@"
+  fi
+}
 alias oc='opencode'
 export EDITOR=nvim
 export XDG_CONFIG_HOME="$HOME/.config"

@@ -1,4 +1,10 @@
 {
-	"$schema": "https://opencode.ai/tui.json",
-	"theme": "lucent-orng"
+  "$schema": "https://opencode.ai/tui.json",
+  "theme": "lucent-orng",
+  "plugin": ["./rex-status.mjs"],
+  "attention": {
+    "enabled": true,
+    "notifications": true,
+    "sound": false
+  }
 }
