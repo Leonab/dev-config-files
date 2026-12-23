@@ -56,6 +56,8 @@ return {
     keymap.set("n", "<leader>fb", builtin.buffers, { desc = "[F]ind [B]uffers" })
 
     keymap.set("n", "<leader>fg", builtin.git_files, { desc = "[F]ind [G]it files" })
+    keymap.set("n", "<leader>fh", builtin.git_bcommits, { desc = "Find Git commits for current file" })
+    keymap.set("n", "<leader>fH", builtin.git_commits, { desc = "Find Git commits for repo" })
 
     keymap.set("n", "<leader>fsk", builtin.keymaps, { desc = "[S]earch [K]eymaps" })
 
